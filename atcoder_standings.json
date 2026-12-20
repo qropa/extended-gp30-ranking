@@ -1629,19 +1629,19 @@
         "ranking": [
             {
                 "rank": 1,
-                "username": "yurahuna"
-            },
-            {
-                "rank": 2,
                 "username": "matum"
             },
             {
+                "rank": 2,
+                "username": "yurahuna"
+            },
+            {
                 "rank": 3,
-                "username": "Wayne2"
+                "username": "Psyho"
             },
             {
                 "rank": 4,
-                "username": "Psyho"
+                "username": "Wayne2"
             },
             {
                 "rank": 5,
@@ -2004,11 +2004,11 @@
         "ranking": [
             {
                 "rank": 1,
-                "username": "imazato"
+                "username": "NOI_AK_ME"
             },
             {
                 "rank": 2,
-                "username": "NOI_AK_ME"
+                "username": "imazato"
             },
             {
                 "rank": 3,
@@ -2399,11 +2399,11 @@
             },
             {
                 "rank": 6,
-                "username": "jugnuc"
+                "username": "eijirou"
             },
             {
                 "rank": 7,
-                "username": "eijirou"
+                "username": "jugnuc"
             },
             {
                 "rank": 8,
@@ -3858,19 +3858,19 @@
             },
             {
                 "rank": 27,
-                "username": "christopher20"
-            },
-            {
-                "rank": 28,
-                "username": "Axton"
-            },
-            {
-                "rank": 29,
                 "username": "link526267"
             },
             {
-                "rank": 30,
+                "rank": 28,
                 "username": "Kevin911"
+            },
+            {
+                "rank": 29,
+                "username": "christopher20"
+            },
+            {
+                "rank": 30,
+                "username": "Axton"
             }
         ]
     },
@@ -4403,11 +4403,11 @@
             },
             {
                 "rank": 7,
-                "username": "Kevin911"
+                "username": "cocoa_iris"
             },
             {
                 "rank": 8,
-                "username": "cocoa_iris"
+                "username": "Kevin911"
             },
             {
                 "rank": 9,
@@ -6008,15 +6008,15 @@
             },
             {
                 "rank": 2,
-                "username": "kozima"
-            },
-            {
-                "rank": 3,
                 "username": "benben181"
             },
             {
-                "rank": 4,
+                "rank": 3,
                 "username": "yosupo"
+            },
+            {
+                "rank": 4,
+                "username": "kozima"
             },
             {
                 "rank": 5,
@@ -6161,11 +6161,11 @@
             },
             {
                 "rank": 9,
-                "username": "yunix"
+                "username": "jfy2015"
             },
             {
                 "rank": 10,
-                "username": "jfy2015"
+                "username": "yunix"
             },
             {
                 "rank": 11,
@@ -7899,15 +7899,15 @@
             },
             {
                 "rank": 6,
-                "username": "sinzyousan"
+                "username": "wata_admin"
             },
             {
                 "rank": 7,
-                "username": "tanakh"
+                "username": "sinzyousan"
             },
             {
                 "rank": 8,
-                "username": "wata_admin"
+                "username": "tanakh"
             },
             {
                 "rank": 9,
@@ -8818,15 +8818,15 @@
             },
             {
                 "rank": 17,
-                "username": "Kiri8128"
+                "username": "Sojiro"
             },
             {
                 "rank": 18,
-                "username": "Moegi"
+                "username": "Kiri8128"
             },
             {
                 "rank": 19,
-                "username": "Sojiro"
+                "username": "Moegi"
             },
             {
                 "rank": 20,
